@@ -1,0 +1,23 @@
+server:
+  port: 7070
+
+spring:
+  application:
+    name: opensearch-spring
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 15MB
+      enabled: true
+
+# OpenSearch 설정
+opensearch:
+  host: localhost
+  port: 9200
+  username: admin
+  password: OpenSearch2025!
+  index:
+    name: documents
+    settings:
+      number_of_shards: 1
+      number_of_replicas: 0 
